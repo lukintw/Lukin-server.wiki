@@ -17,7 +17,7 @@ data : {
 }
 ```
 
-### 更新寵物資料 ( POST )
+### 更新寵物資料 ( PUT )
 #### /api/pets/{pet_id}
 ```
 pet : {
@@ -30,3 +30,11 @@ pet : {
 }
 
 ```
+
+### 和陌生人打招戶 ( POST )
+#### /api/chats/say_hello
+```
+(required) player_id={id}
+(required) friend_id={id}
+```
+會自動產生一筆 "Hello~" 的聊天內容
