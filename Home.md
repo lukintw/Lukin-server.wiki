@@ -66,3 +66,44 @@ ps: 會自動產生一筆 "Hello~" 的聊天內容
 ```
 (required) player_id={id}
 ```
+#### return:
+```
+{"code":200,
+ "msg":"success",
+ "data":
+    [{"player_data":{
+         "id":1,
+         "player_id":1,
+         "current_hp":30,
+         "point":5,
+         "current_pet":1,
+         "latitude":20.554,
+         "longitude":121.322,
+         "created_at":"2019-08-04T09:41:11.481Z",
+         "updated_at":"2019-08-12T13:23:53.604Z"},
+      "player":{
+         "id":1,
+         "name":"johnliu",
+         "gender":1,
+         "birth":'1990-11-11T00:00:00.000Z',
+         "height":175,
+         "education":1,
+         "personality":1,
+         "image":"www.fff.com",
+         "created_at":"2019-08-04T09:40:26.180Z",
+         "updated_at":"2019-08-04T09:40:26.180Z"},
+      "player_pet":[
+         { 
+           "id":1,
+           "player_id":1,
+           "is_used":true,
+           "lv":1,
+           "equipment":3,
+           "experience":333,
+           "go_time": "2019-08-04T09:41:17.226Z",
+           "back_time":"2019-08-07T09:41:17.226Z",
+           "created_at":"2019-08-04T09:41:17.226Z",
+           "updated_at":"2019-08-12T13:38:18.387Z"}],
+       "match_value":30
+       }]}
+```
