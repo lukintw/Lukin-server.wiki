@@ -1,3 +1,35 @@
+# Auth
+
+### 登入和註冊
+#### /api/home/auth?fb_id=MTAw
+#### params:
+```
+(required) fb_id={id},
+```
+note: fb_id 要先用 base_64 加密，例如 id: 100，要加密為 MTAw
+#### return
+```
+data:{
+'fb_id': 100
+'timestamp': 1566490222000
+}
+```
+
+### Token 製作法
+每次呼叫 API 時，都要將`fb_id`和登入`timestamp`做加密。
+
+要使用`HMAC-SHA256`加密，key 是登入`timestamp(毫秒)`，data 是`fb_id`。
+
+加密後的文字儲存在`auth_token`
+然後要在`header`設置:
+```
+fb_id: 100
+timestamp: 1566490222000
+auth_token: 6a3bf3c845a54633aa1ff7e65f7233cb2bd12365252eec7bc1adda828b040bba
+```
+否則 status_code 會回 401
+
+
 ### 建立好友 ( POST )
 #### /api/friends
 #### params:
