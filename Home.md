@@ -164,6 +164,51 @@ personality=2
     ]
 ```
 
+### 獲取答題結果 ( GET )
+#### /api/player_grades/grade
+#### params:
+```
+(required) player_id={id}
+```
+#### return
+```
+    "answer_result": "ENTJ",
+    "grades": [
+        {
+            "id": 17,
+            "player_id": 1,
+            "aspect": "IE",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.314Z",
+            "updated_at": "2019-08-24T17:02:27.314Z"
+        },
+        {
+            "id": 18,
+            "player_id": 1,
+            "aspect": "NS",
+            "grade": 65,
+            "created_at": "2019-08-24T17:02:27.329Z",
+            "updated_at": "2019-08-24T17:02:40.882Z"
+        },
+        {
+            "id": 19,
+            "player_id": 1,
+            "aspect": "FT",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.342Z",
+            "updated_at": "2019-08-24T17:02:27.342Z"
+        },
+        {
+            "id": 20,
+            "player_id": 1,
+            "aspect": "PJ",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.349Z",
+            "updated_at": "2019-08-24T17:02:27.349Z"
+        }
+    ]
+```
+
 # 地圖 API
 
 ### 和陌生人打招戶 ( POST )
