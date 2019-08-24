@@ -111,7 +111,58 @@ personality=2
         }]
 ```
 
-
+# 心測 API
+### 答題 ( POST )
+#### /api/player_grades/answer
+#### params:
+```
+(required) player_id={id}
+(required) questions={
+'1' : 3,
+'2' : 4,
+..
+..
+'20' : 1
+}
+```
+#### return
+```
+    "answer_result": "ENTJ",
+    "grades": [
+        {
+            "id": 17,
+            "player_id": 1,
+            "aspect": "IE",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.314Z",
+            "updated_at": "2019-08-24T17:02:27.314Z"
+        },
+        {
+            "id": 18,
+            "player_id": 1,
+            "aspect": "NS",
+            "grade": 65,
+            "created_at": "2019-08-24T17:02:27.329Z",
+            "updated_at": "2019-08-24T17:02:40.882Z"
+        },
+        {
+            "id": 19,
+            "player_id": 1,
+            "aspect": "FT",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.342Z",
+            "updated_at": "2019-08-24T17:02:27.342Z"
+        },
+        {
+            "id": 20,
+            "player_id": 1,
+            "aspect": "PJ",
+            "grade": 50,
+            "created_at": "2019-08-24T17:02:27.349Z",
+            "updated_at": "2019-08-24T17:02:27.349Z"
+        }
+    ]
+```
 
 # 地圖 API
 
