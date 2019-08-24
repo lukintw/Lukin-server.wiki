@@ -30,6 +30,7 @@ auth_token: 6a3bf3c845a54633aa1ff7e65f7233cb2bd12365252eec7bc1adda828b040bba
 否則 status_code 會回 401
 
 
+# 資料交換 API
 ### 建立好友 ( POST )
 #### /api/friends
 #### params:
@@ -76,6 +77,36 @@ pet : {
 ```
 true
 ```
+### 篩選好友 ( POST )
+#### /api/players/filter_friends
+#### params:
+```
+(required) player_id={id}
+```
+#### return
+```
+"data" :   [{
+            "id": 1,
+            "name": "johnliu",
+            "gender": 0,
+            "birth": 1994-11-18,
+            "height": 175,
+            "education": 2,
+            "personality": 4,
+            "image": null,
+            "created_at": "2019-08-04T09:40:26.180Z",
+            "updated_at": "2019-08-04T09:40:26.180Z",
+            "log_in_at": "2019-08-04T09:40:26.180Z",
+            "datum": [
+                {
+                    "latitude": 20.554,
+                    "longitude": 121.322
+                }
+            ]
+        }]
+```
+
+
 
 # 地圖 API
 
