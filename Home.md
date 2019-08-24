@@ -82,6 +82,11 @@ true
 #### params:
 ```
 (required) player_id={id}
+gender = 1
+age = 20,30
+height=170,190
+education=1
+personality=2
 ```
 #### return
 ```
