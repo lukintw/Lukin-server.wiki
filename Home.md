@@ -271,3 +271,35 @@ ps: 會自動產生一筆 "Hello~" 的聊天內容
        "match_value":30
        }]}
 ```
+
+# 聊天 API
+### WebSocket 建立方法
+1. 建立 WebSocket 綁定 'ws://localhost:5000/cable'
+
+2. 建立 subscribe msg 綁定 'ChatMessagesChannel'
+```
+{"command":"subscribe","identifier":"{\"channel\":\"ChatMessagesChannel\"}"}
+```
+
+3. 建立 data JSON object:
+```
+{"command":"message","identifier":"{\"channel\":\"ChatMessagesChannel\"}","data":"{\"content\":\"Go\",\"speaker_id\":\"2\",\"chat_box_id\":\"11\",\"action\":\"send_text\"}"}
+```
+
+4. 綁定 onmessage 事件去監聽 event
+
+5. JS Example
+```javascript
+//step1
+var socket = new WebSocket('ws://localhost:5000/cable')
+//step2
+var subscribeMsg = {"command": "subscribe", "identifier":"{\"channel\":\"ChatMessagesChannel\"}"}
+socket.send(JSON.stringify(subscribeMsg))
+//step3
+var data = {"command":"message","identifier":"{\"channel\":\"ChatMessagesChannel\"}","data":"{\"content\":\"Go\",\"speaker_id\":\"2\",\"chat_box_id\":\"11\",\"action\":\"send_text\"}"}
+socket.send(JSON.stringify(data))
+//step4
+socket.onmessage = event => {
+    console.log(event)
+}
+```
