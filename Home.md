@@ -274,7 +274,7 @@ ps: 會自動產生一筆 "Hello~" 的聊天內容
 
 # 聊天 API
 ### WebSocket 建立方法
-1. 建立 WebSocket 綁定 'ws://localhost:5000/cable'
+1. 建立 WebSocket 綁定 'ws://18.222.92.89//cable'
 
 2. 建立 subscribe msg 綁定 'ChatMessagesChannel'
 ```
