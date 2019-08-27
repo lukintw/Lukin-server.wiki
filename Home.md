@@ -303,3 +303,35 @@ socket.onmessage = event => {
     console.log(event)
 }
 ```
+### 獲取使用者聊天資料 ( GET )
+#### /api/chats/chat_info
+#### params:
+```
+(required) player_id:{id}
+(required) friend_id:{id}
+```
+#### return
+```
+"data": {
+        "id": 5,
+        "player_id": 1,
+        "friend_id": 100,
+        "match_value":10,
+        "created_at": "2019-08-25T06:45:26.574Z",
+        "updated_at": "2019-08-25T06:45:26.574Z",
+        "chat_box_id": 11
+    }
+```
+
+### 更新使用者聊天契合度評分 ( POST )
+#### /api/chats/update_match_value
+#### params:
+```
+(required) player_id: {id}
+(required) friend_id: {id}
+(required) match_value: 10
+```
+#### return
+```
+true
+```
