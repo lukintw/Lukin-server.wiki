@@ -31,6 +31,54 @@ auth_token: 6a3bf3c845a54633aa1ff7e65f7233cb2bd12365252eec7bc1adda828b040bba
 
 
 # 資料交換 API
+
+### 用戶資料
+#### /api/players/{player_id}
+#### return
+```
+ "data": {
+        "id": 1,
+        "name": "johnliu",
+        "gender": 1,
+        "birth": "1994-11-18T15:59:16.000Z",
+        "height": 175,
+        "education": 3,
+        "personality": 2,
+        "image": "https://www.image.com",
+        "created_at": "2019-08-04T09:40:26.180Z",
+        "updated_at": "2019-08-24T17:02:40.893Z",
+        "log_in_at": "2019-08-24T17:02:40.893Z",
+        "answer_result": "ENTJ"
+    },
+    "player_data": [
+        {
+            "id": 1,
+            "player_id": 1,
+            "current_hp": 14,
+            "point": 2,
+            "current_pet": 1,
+            "latitude": 20.554,
+            "longitude": 121.322,
+            "created_at": "2019-08-04T09:41:11.481Z",
+            "updated_at": "2019-08-12T13:23:53.604Z"
+        }
+    ],
+    "player_pets": [
+        {
+            "id": 1,
+            "player_id": 1,
+            "is_used": false,
+            "lv": 1,
+            "equipment": 2,
+            "experience": 123.5,
+            "go_time": "2019-08-24T17:02:40.893Z",
+            "back_time": "2019-08-24T17:02:40.893Z",
+            "created_at": "2019-08-04T09:41:17.226Z",
+            "updated_at": "2019-08-12T13:38:18.387Z"
+        }
+    ]
+```
+
 ### 建立好友 ( POST )
 #### /api/friends
 #### params:
